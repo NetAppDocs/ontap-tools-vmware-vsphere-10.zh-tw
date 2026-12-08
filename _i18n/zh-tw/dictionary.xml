@@ -1904,7 +1904,6 @@ Sudo rke2-uninstall.sh （所有 VM ）。</block>
   <block id="dbabfcb48125f6c3a069313029fdada8" category="list-text">如需更多資訊，請參閱 VMware 文件：</block>
   <block id="381b5a0822c9882ced35624a3338ea81" category="inline-link">不同解決方案路徑的 vSphere 憑證需求</block>
   <block id="bab39c0d7f700e0dbd68e4761a2c9ac4" category="inline-link">替換 vCenter Machine SSL 憑證自訂憑證授權單位簽署憑證</block>
-  <block id="81c3c30e39dc6db9cf179ead4dc53c00" category="list-text"><block ref="81c3c30e39dc6db9cf179ead4dc53c00" category="inline-link-rx"></block></block>
   <block id="4ce004ede8d7c5a94bcc602e81d0dd46" category="inline-link">錯誤：主題備用名稱（SAN）欄位不包含 PNID。請提供有效的證書</block>
   <block id="e124d9a97cf59877517198f1cf0f104c" category="list-text"><block ref="e124d9a97cf59877517198f1cf0f104c" category="inline-link-rx"></block></block>
   <block id="608710d42ef8659d2d9da02848081770" category="paragraph">使用上一步遷移作業傳回的「id」值。作業完成後，請檢閱作業回應中的遷移報告。</block>
@@ -3237,4 +3236,5 @@ Sudo rke2-uninstall.sh （所有 VM ）。</block>
   <block id="f12b92f1d5668f1f94a0ad1f11f6cfe8" category="list-text"><block ref="c3933049d26fccba0396e7760f0fba06" prefix="" category="inline-code"></block></block>
   <block id="885d21dec9edfd9e47c0de1b52512a21" category="list-text">從 vCenter Server 中移除 VM。請參閱<block ref="f91a993b6f6c788bbf2a6ee8baba0206" category="inline-link-rx"></block>。</block>
   <block id="6e0fe697d4f7df604cb13a3a0b92121e" category="list-text">若要移除虛擬機器，請參閱<block ref="f91a993b6f6c788bbf2a6ee8baba0206" category="inline-link-rx"></block></block>
+  <block id="4694fee56714924393612e90d5b5962f" category="list-text"><block ref="4694fee56714924393612e90d5b5962f" category="inline-link-rx"></block></block>
 </blocks>
